@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+    background: linear-gradient(135deg, #fce4ec, #e8dff5, #f8e9e0);
+    background-size: 200% 200%;
+    animation: gradientMove 8s ease infinite;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 20px 55px rgba(92, 50, 75, 0.16);
+    animation: appear 0.8s ease;
+}
+
+h1 {
+    color: #873c62;
+    font-size: 29px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    color: #777;
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 17px;
+    border: 1px solid #ead9e3;
+    border-radius: 13px;
+    background: #fffafd;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #b45b87;
+    box-shadow: 0 0 0 4px rgba(180,91,135,0.12);
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(120deg, #8e4165, #c36b91);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(142,65,101,0.25);
+}
+
+.profile-card {
+    margin-top: 30px;
+    padding: 30px 22px;
+    background: linear-gradient(145deg, #fff5fa, #f5efff);
+    border: 1px solid #f0dce8;
+    border-radius: 22px;
+    animation: appear 0.7s ease;
+}
+
+.profile-card img {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    color: #873c62;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.profile-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gradientMove {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@media (max-width: 550px) {
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
